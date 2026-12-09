@@ -1,0 +1,4 @@
+[
+  {"q": "x^2 - 5x + 6 = 0 tenglamaning ildizlari yig'indisi nechaga teng?", "options": ["5", "6", "-5", "1"], "answer": 0},
+  {"q": "2^5 nechaga teng?", "options": ["10", "16", "32", "25"], "answer": 2}
+]

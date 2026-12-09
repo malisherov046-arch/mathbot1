@@ -1,0 +1,11 @@
+{
+  "books": [
+    {"id": "ids1", "title": "IDS 1-qism", "topics": [
+      {"id": "vieta", "title": "Viyet teoremasi", "count": 40,
+       "videos": {"default": "https://youtube.com/PASTE_LINK"}},
+      {"id": "kvadrat", "title": "Kvadrat tenglamalar", "count": 40}
+    ]},
+    {"id": "ids2", "title": "IDS 2-qism", "topics": [{"id": "mavzu1", "title": "Mavzu nomi", "count": 30}]},
+    {"id": "ids3", "title": "IDS 3-qism", "topics": [{"id": "mavzu1", "title": "Mavzu nomi", "count": 30}]}
+  ]
+}
